@@ -1,5 +1,11 @@
 # Self-balancing robot with PID — Arduino Nano / Nano ESP32
 
+<p align="center">
+  <a href="media/balancing-robot-demo.mov"><img src="media/balancing-robot-demo.gif" width="288" alt="The robot balancing while driven with an Xbox controller, with the live telemetry app on the laptops"></a>
+</p>
+
+<p align="center"><a href="media/balancing-robot-demo.mov">Watch the full video (MOV)</a></p>
+
 Two-wheeled inverted pendulum with an MPU6050, an L298N driver and DC motors. This repository includes:
 
 - **One firmware** for both the classic Arduino Nano and the Arduino Nano ESP32. Both use the same terminal shield and the same wires.
